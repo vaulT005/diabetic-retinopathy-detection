@@ -23,9 +23,23 @@ It demonstrates the application of Deep Learning and Computer Vision in medical 
 - Convolutional Neural Network (CNN)
 
 ## Dataset
-Retinal fundus images from the Kaggle Diabetic Retinopathy dataset (2019).
+## Dataset
 
-The images are organized into class-specific folders and processed using PyTorch's ImageFolder.
+Dataset: [Diabetic Retinopathy 224x224 (2019) – Kaggle](https://www.kaggle.com/datasets/sovitrath/diabetic-retinopathy-224x224-2019-data)
+
+The dataset contains preprocessed retinal fundus images resized to 224×224 pixels for diabetic retinopathy classification.
+
+The dataset was downloaded using the KaggleHub Python library.
+
+```python
+import kagglehub
+
+path = kagglehub.dataset_download(
+    "sovitrath/diabetic-retinopathy-224x224-2019-data"
+)
+
+print(path)
+```
 
 ## Project Workflow
 1. Load retinal fundus images.
