@@ -68,4 +68,4 @@ print(path)
 This project helped me understand Deep Learning fundamentals, CNN architectures, transfer learning, image preprocessing, and multi-class image classification.
 
 ## Disclaimer
-This project is developed for educational purposes only. It is not a clinically validated diagnostic system and should not be used as a substitute for professional medical examination.
+Built this project solely for learning and educational purposes. It isn't an official medical tool, so please don't rely on it for a diagnosis, always check in with a real doctor for medical advice.
